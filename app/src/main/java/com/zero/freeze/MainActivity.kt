@@ -237,7 +237,6 @@ class MainActivity : AppCompatActivity() {
                 l.tag = Triple(name, pkg, badge)
                 l
             }
-            @Suppress("UNCHECKED_CAST")
             val (name, pkg, badge) = row.tag as Triple<TextView, TextView, TextView>
             name.text = item.label
             pkg.text = item.pkg
