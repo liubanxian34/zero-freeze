@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <item name="btn_freeze_all" type="id" />
+    <item name="btn_unfreeze_all" type="id" />
+    <item name="btn_refresh" type="id" />
+    <item name="tv_status" type="id" />
+</resources>
